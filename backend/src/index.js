@@ -93,6 +93,10 @@ app.use('/api/*', async (c, next) => {
     c.header('Vary', 'Origin');
   }
 
+  // Prevent an edge or intermediary from reusing one origin's CORS response for another.
+  c.header('Cache-Control', 'no-store, private');
+  c.header('X-Vikide-Cors-Policy', 'dual-origin');
+
   if (c.req.method === 'OPTIONS') {
     c.header('Access-Control-Allow-Methods', 'GET,HEAD,PUT,POST,DELETE,PATCH,OPTIONS');
     c.header('Access-Control-Allow-Headers', c.req.header('Access-Control-Request-Headers') || 'Content-Type,Authorization');

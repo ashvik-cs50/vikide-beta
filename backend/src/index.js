@@ -84,6 +84,7 @@ app.use('/api/*', async (c, next) => {
     'https://vikco.qd.je',
     'http://vikco.qd.je',
     'https://vikco.qzz.io',
+    'http://beta.vikco.qzz.io',
     ...localDevelopmentOrigins,
   ].filter(Boolean));
 

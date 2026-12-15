@@ -521,7 +521,7 @@
         .project-card-body { flex: 1; min-width: 0; }
         .project-card-name { font-size: 10px; font-weight: 700; text-transform: uppercase; color: #fff; letter-spacing: 0.05em; display: flex; align-items: center; gap: 6px; }
         .project-card-name .cloud-dot { width: 5px; height: 5px; border-radius: 50%; background: var(--neon); flex-shrink: 0; }
-        .project-card-desc { font-size: 9px; color: var(--text-muted); margin-top: 3px; line-height: 1.5; overflow: hidden; text-overflow: ellipsis; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+        .project-card-desc { font-size: 9px; color: var(--text-muted); margin-top: 3px; line-height: 1.5; overflow: hidden; text-overflow: ellipsis; display: -webkit-box; line-clamp: 2; -webkit-box-orient: vertical; }
         .project-card-meta { font-size: 8px; color: var(--text-dim); margin-top: 4px; letter-spacing: 0.08em; }
         .project-card-actions { display: flex; gap: 4px; margin-top: 8px; }
         .project-btn {
@@ -863,7 +863,7 @@
         .community-stat-label { font-size: 8px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.2em; color: var(--text-muted); margin-top: 4px; }
 
         /* AI Settings */
-        select { -webkit-appearance: none; }
+        select { appearance: none; }
     </style>
 </head>
 <body>
@@ -2193,8 +2193,8 @@ window.switchDashTab = (tab) => {
 
 const API_BASE = window.VIK_API_BASE || (
     ['localhost', '127.0.0.1'].includes(window.location.hostname)
-        ? 'http://127.0.0.1:8787/api'
-        : 'https://api.vikco.qzz.io/api'
+        ? 'http://127.0.0.1:3001/api'
+        : 'https://vikide.onrender.com/api'
 );
 
 // API Authentication functions

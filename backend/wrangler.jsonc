@@ -7,15 +7,11 @@
 		"nodejs_compat"
 	],
 	"main": "src/index.js",
+	"workers_dev": true,
 	"observability": {
 		"enabled": true
 	},
-	"routes": [
-		{
-			"pattern": "api.vikco.qzz.io",
-			"custom_domain": true
-		}
-	],
+
 	"vars": {
 		"FRONTEND_URL": "https://vikco.qd.je"
 	},
